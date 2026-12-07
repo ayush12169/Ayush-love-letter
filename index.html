@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Half of Soul ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffe0ec, #f8bbd0);
+  font-family: Georgia, serif;
+  padding: 20px;
+}
+
+.container {
+  text-align: center;
+  max-width: 420px;
+  width: 100%;
+}
+
+h2 {
+  color: #ad1457;
+  margin-bottom: 35px;
+}
+
+.envelope {
+  width: 280px;
+  height: 180px;
+  background: #e91e63;
+  margin: auto;
+  position: relative;
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 0 10px 25px #ad145755;
+}
+
+.envelope::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 140px solid transparent;
+  border-right: 140px solid transparent;
+  border-top: 100px solid #f06292;
+  z-index: 2;
+  transform-origin: top;
+  transition: transform 0.7s;
+}
+
+.envelope::after {
+  content: "💌";
+  position: absolute;
+  top: 65px;
+  left: 120px;
+  font-size: 40px;
+  z-index: 3;
+}
+
+.envelope.open::before {
+  transform: rotateX(180deg);
+}
+
+.letter {
+  display: none;
+  background: #fffaf5;
+  padding: 28px 22px;
+  border-radius: 12px;
+  margin-top: 25px;
+  color: #653347;
+  line-height: 1.8;
+  text-align: left;
+  box-shadow: 0 8px 25px #ad145733;
+  animation: appear 1s ease;
+}
+
+.letter h3 {
+  text-align: center;
+  color: #c2185b;
+}
+
+.letter.show {
+  display: block;
+}
+
+.signature {
+  text-align: right;
+  color: #c2185b;
+  font-style: italic;
+  margin-top: 25px;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>A Little Something For You ❤️</h2>
+
+<div class="envelope" id="envelope"
+onclick="openLetter()"></div>
+
+<p id="hint" style="color:#ad1457;">
+Tap the envelope to open your surprise 💌
+</p>
+
+<div class="letter" id="letter">
+
+<h3>Dear My Half of Soul, ❤️</h3>
+
+<p>
+I don't know where to begin, but I just want you to
+know how special you are to me. Sometimes I wish
+I could put all my feelings into words, but words
+will never be enough to explain what you mean to me.
+</p>
+
+<p>
+You are one of those people who make ordinary
+moments feel beautiful. Even the smallest things
+become special when they involve you.
+</p>
+
+<p>
+I may not always be perfect with words, and I may
+not always know how to express my feelings, but
+please know that you hold a very special place in
+my heart.
+</p>
+
+<p>
+Thank you for being you, for your presence, your
+smile, and all those little moments that mean more
+to me than you probably realise.
+</p>
+
+<p>
+I don't know what the future holds, but I genuinely
+hope we continue making beautiful memories
+together. I want to be there for your happy days,
+your difficult days, and all the little moments
+in between.
+</p>
+
+<p>
+And there's one thing I really want you to know:
+I only want you in my life. Not because I need
+someone to complete me, but because life feels
+more beautiful with you in it. If I had to choose
+again, my heart would still choose you. ❤️
+</p>
+
+<p>
+No matter how busy life gets or how much things
+change, I hope you never forget how special you
+are to me. You will always have a beautiful place
+in my heart.
+</p>
+
+<div class="signature">
+With lots of love,<br>
+Yours Ayush ❤️
+</div>
+
+</div>
+</div>
+
+<script>
+function openLetter() {
+  document.getElementById("envelope")
+    .classList.add("open");
+
+  document.getElementById("letter")
+    .classList.add("show");
+
+  document.getElementById("hint")
+    .style.display = "none";
+}
+</script>
+
+</body>
+</html>
